@@ -110,4 +110,6 @@ Después de modificar el tamaño, se debe ejecutar nuevamente el programa y carg
 
 ## Datos
 
-camila
+Camila Amor Del Angel Cervantes 
+
+Estructura de datos 
